@@ -63,3 +63,7 @@ hashcat -m 18400 -a 0 -D 1 --potfile-disable --restore-disable test_absent.hash 
 -D 1 — CPU OpenCL. Potfile отключён, чтобы каждый запуск выполнял
 проверку заново. Для положительного теста Status: Cracked,
 для отрицательного — Exhausted (код завершения 1).
+
+## Результаты измерений времени и сравнение python и Hashcat
+
+https://docs.google.com/document/d/12djLd5dyiTT4r3gTHUoRuJW6vELLSOXvcpPpYgF-w8M/edit?usp=sharing
