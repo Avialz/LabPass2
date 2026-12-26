@@ -1,0 +1,23 @@
+hashcat (v6.2.5) starting in backend information mode
+
+OpenCL Info:
+============
+
+OpenCL Platform ID #1
+  Vendor..: The pocl project
+  Name....: Portable Computing Language
+  Version.: OpenCL 2.0 pocl 1.8  Linux, None+Asserts, RELOC, LLVM 11.1.0, SLEEF, DISTRO, POCL_DEBUG
+
+  Backend Device ID #1
+    Type...........: CPU
+    Vendor.ID......: 128
+    Vendor.........: GenuineIntel
+    Name...........: pthread-Intel(R) Celeron(R) N4120 CPU @ 1.10GHz
+    Version........: OpenCL 1.2 pocl HSTR: pthread-x86_64-pc-linux-gnu-goldmont-plus
+    Processor(s)...: 4
+    Clock..........: 2600
+    Memory.Total...: 2789 MB (limited to 512 MB allocatable in one block)
+    Memory.Free....: 1362 MB
+    OpenCL.Version.: OpenCL C 1.2 pocl
+    Driver.Version.: 1.8
+
